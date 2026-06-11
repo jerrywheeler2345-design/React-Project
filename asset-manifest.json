@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/React-Project/static/css/main.1c4a660f.css",
+    "main.js": "/React-Project/static/js/main.e744b14e.js",
+    "static/media/BahamaFooterVID.mp4": "/React-Project/static/media/BahamaFooterVID.910964dcdae5313aff31.mp4",
+    "static/media/video.mp4": "/React-Project/static/media/video.4efcbe278d8d061270ed.mp4",
+    "static/media/Angkor_wat.jpg": "/React-Project/static/media/Angkor_wat.eef32a490f80ea574bd6.jpg",
+    "static/media/Cinque_Terre.jpg": "/React-Project/static/media/Cinque_Terre.cc2f2bd6a62fc8a32759.jpg",
+    "static/media/Bali_island.jpg": "/React-Project/static/media/Bali_island.f024af0b01cc8c2c4e25.jpg",
+    "static/media/machu.jpg": "/React-Project/static/media/machu.7efd996169ffb0cb2dc4.jpg",
+    "static/media/Guanajuato.jpg": "/React-Project/static/media/Guanajuato.14a0d1511a87db05cf2f.jpg",
+    "static/media/bora_bora.jpg": "/React-Project/static/media/bora_bora.2f6b5c84149f52a5d441.jpg",
+    "static/media/Taj_mahal.jpg": "/React-Project/static/media/Taj_mahal.51132b4fcb8aeb166308.jpg",
+    "static/media/barrier_reef.jpg": "/React-Project/static/media/barrier_reef.a01a5e4e40280c3021c1.jpg",
+    "static/media/Cappadoccia.jpg": "/React-Project/static/media/Cappadoccia.4fd5415a975cd1143a83.jpg",
+    "index.html": "/React-Project/index.html",
+    "main.1c4a660f.css.map": "/React-Project/static/css/main.1c4a660f.css.map",
+    "main.e744b14e.js.map": "/React-Project/static/js/main.e744b14e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c4a660f.css",
+    "static/js/main.e744b14e.js"
+  ]
+}
